@@ -21,6 +21,7 @@ log.txt
 /chat_transcript.zip
 /agent-trace.zip
 /submission-stage/
+/agent-trace/
 /agent-traces/
 
 # Runtime caches and generated agent traces
