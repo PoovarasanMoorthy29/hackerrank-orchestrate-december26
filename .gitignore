@@ -1,0 +1,29 @@
+# Secrets & environment
+.env
+.env.*
+
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Challenge transcript, staged traces, and generated submission artifacts (per AGENTS.md / SUBMISSION.md)
+log.txt
+/output.csv
+/output.partial.csv
+*.partial.csv
+*.checkpoint.jsonl
+/code.zip
+/chat_transcript.zip
+/agent-trace.zip
+/submission-stage/
+/agent-traces/
+
+# Runtime caches and generated agent traces
+code/.cache/
+code/traces/
+code/sample_output_run.csv
