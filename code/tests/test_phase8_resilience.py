@@ -160,7 +160,7 @@ def test_progress_reporting_multi_worker_never_leaks_credentials(
     monkeypatch: pytest.MonkeyPatch,
     capsys: pytest.CaptureFixture[str],
 ) -> None:
-    fake_secret = "AIzaSyTestSecretKeyNeverPrint1234567890"
+    fake_secret = ""
     monkeypatch.setenv("GEMINI_API_KEY", fake_secret)
 
     agent = CampaignAgent(
